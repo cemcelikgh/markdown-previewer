@@ -1,6 +1,6 @@
 import { configureStore } from '@reduxjs/toolkit';
 import displayReducer from './features/displaySlice';
-import textReducer from './features/textSlice';
+import textReducer from './features/text-slice/textSlice';
 
 export const makeStore = () => {
   return configureStore({

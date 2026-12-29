@@ -2,7 +2,8 @@
 
 import { selectDisplay, togglePreviewerDisplay }
   from "@/lib/features/displaySlice";
-import { selectText, setText } from "@/lib/features/textSlice";
+import { selectText, setText }
+  from "@/lib/features/text-slice/textSlice";
 import { Size } from '@/types/types';
 import { useState, ChangeEvent } from "react";
 import { useAppDispatch, useAppSelector } from "@/lib/hooks";

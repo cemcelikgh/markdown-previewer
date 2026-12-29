@@ -1,4 +1,4 @@
-# markdown_previewer
+# markdown-previewer
 Patika Intermediate Frontend Web Development Path Certification Task
 <br>Markdown Previewer
 <br>Redux Toolkit, TypeScript, Next.js

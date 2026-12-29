@@ -4,7 +4,7 @@ import { Element } from '@/types/types';
 import { marked } from 'marked';
 import { selectDisplay, toggleEditorDisplay }
   from '@/lib/features/displaySlice';
-import { selectText } from '@/lib/features/textSlice';
+import { selectText } from '@/lib/features/text-slice/textSlice';
 import { useAppDispatch, useAppSelector } from '@/lib/hooks';
 import { useEffect, useState } from 'react';
 import parse from 'html-react-parser';
